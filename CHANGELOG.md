@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here.
 
+## 2026-11-15
+
+The README contents list now sits under the header inside the expander.
+
 ## Unreleased — 2026-09-07
 
 - Added a continuously published Antora component for the Desktop Tooling docs hub.
